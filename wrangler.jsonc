@@ -1,0 +1,11 @@
+// Configuração do Cloudflare para o site da Borracharia e Oficina Móvel do GG.
+// É um site estático: o Cloudflare só entrega os arquivos da pasta publico/.
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "borracharia-do-gg",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./publico",
+    "not_found_handling": "404-page"
+  }
+}
