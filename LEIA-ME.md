@@ -1,18 +1,13 @@
 # Site da Borracharia e Oficina Móvel do GG
 
-Site de uma página para a Borracharia e Oficina Móvel do GG (Nova Andradina – MS), atendimento 24 horas.
+Cópia exata do site de oficina do portfólio (mesmo visual, textos e fotos), só com as informações da Borracharia e Oficina Móvel do GG:
+nome, telefone e WhatsApp (67) 98105-0751, endereço em Nova Andradina – MS, nota 4,9 com 56 avaliações do Google e horário 24 horas todos os dias.
 
-## O que tem no site
-
-- Botões de ligar e de WhatsApp para (67) 98105-0751, no topo, no meio da página e numa barra fixa no celular.
-- Pedido de socorro: a pessoa marca o problema, o veículo e pode mandar a localização do celular. O site monta a mensagem e abre o WhatsApp.
-- Serviços, como funciona o atendimento, dicas de segurança enquanto espera, nota 4,9 com 56 avaliações do Google, dúvidas e contato.
-- Sem fotos por enquanto.
+Não tem o painel do dono nem banco de dados: os pedidos de agendamento e orçamento vão só pelo WhatsApp.
 
 ## Onde mudar os dados
 
-Telefone, WhatsApp, endereço, nota, total de avaliações e serviços ficam no começo de `publico/app.js`, no objeto `PADRAO`.
-O mesmo telefone também aparece escrito em `publico/index.html` (para quem abre sem JavaScript).
+No começo de `publico/app.js`, no objeto `OFICINA`. Alguns textos também aparecem escritos em `publico/index.html`.
 
 ## Publicar no Cloudflare
 
@@ -20,5 +15,3 @@ O mesmo telefone também aparece escrito em `publico/index.html` (para quem abre
 2. Escolha importar um repositório do GitHub e selecione `Oficinamecanicaaa`.
 3. Deixe o comando de deploy como `npx wrangler deploy`. Não precisa de comando de build.
 4. Depois de cada envio para a branch `main`, o Cloudflare publica de novo sozinho.
-
-As configurações ficam em `wrangler.jsonc` (só arquivos estáticos da pasta `publico`, sem banco de dados).

@@ -1,398 +1,926 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Borracharia e Oficina Móvel do GG 24h · Nova Andradina – MS</title>
-<meta name="description" content="Pneu furou ou o carro parou? Borracharia e oficina móvel 24 horas em Nova Andradina – MS. Ligue ou chame no WhatsApp: (67) 98105-0751.">
-<meta name="theme-color" content="#141414">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borracharia e Oficina Móvel do GG</title>
+<meta name="claude:search" content="Site completo de uma borracharia e oficina mecânica, com páginas para cada serviço, agendamento em etapas com calendário, pedido de orçamento, galeria, avaliações, dicas de manutenção e contato. Visual escuro e premium com fotos grandes de oficina, detalhes em laranja e fontes Sora e Inter. Tudo é enviado pelo WhatsApp, sem formulários que guardam dados.">
+<meta name="description" content="Borracharia e Oficina Móvel do GG, Nova Andradina – MS, aberto 24 horas. Revisão, óleo, freios, suspensão, motor e injeção, elétrica, ar-condicionado e embreagem. Orçamento e agendamento pelo WhatsApp.">
+<meta name="theme-color" content="#0F1113">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Borracharia e Oficina Móvel do GG 24h">
-<meta property="og:description" content="Atendimento 24 horas em Nova Andradina – MS. O GG vai até você. (67) 98105-0751">
-<meta property="og:image" content="compartilhar.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Borracharia e Oficina Móvel do GG">
+<meta property="og:description" content="Site de oficina mecânica com orçamento e agendamento pelo WhatsApp.">
+<meta property="og:image" content="fotos/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <link rel="preload" href="fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fotos/hero.webp" as="image">
 <link rel="stylesheet" href="estilo.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "AutoRepair",
-  "name": "Borracharia e Oficina Móvel do GG 24h",
-  "telephone": "+55-67-98105-0751",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Geny Martins Reinaldth",
-    "addressLocality": "Nova Andradina",
-    "addressRegion": "MS",
-    "postalCode": "79756-078",
-    "addressCountry": "BR"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-    "opens": "00:00",
-    "closes": "23:59"
-  }
-}
-</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23F26A1B'/%3E%3Cpath d='M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="topo" id="topo">
-  <div class="topo-in">
-    <a class="marca" href="#inicio" aria-label="Borracharia e Oficina Móvel do GG, início">
-      <svg class="marca-pneu" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-pneu"/></svg>
-      <span class="marca-txt"><b>Borracharia do GG</b><small>e oficina móvel · 24h</small></span>
+<div class="aviso-rascunho" role="note">Site em revisão: os textos com <b>sublinhado laranja</b> ainda são de exemplo. As fotos são ilustrativas.</div>
+
+<!-- ===================== CABEÇALHO ===================== -->
+<header class="topo claro-sobre-foto" id="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="#inicio" aria-label="Borracharia do GG, página inicial">
+      <span class="marca-icone" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#i-chave"/></svg></span>
+      <span>BORRACHARIA DO GG<small>e Oficina Móvel 24h</small></span>
     </a>
+
     <nav class="menu" id="menu" aria-label="Menu principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#avaliacoes">Avaliações</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
+      <ul>
+        <li><a href="#inicio" data-rota="inicio">Início</a></li>
+        <li class="tem-sub" data-grupo="oficina">
+          <button class="abre-sub" type="button" aria-expanded="false" aria-controls="sub-oficina">A oficina <svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button>
+          <ul class="sub" id="sub-oficina">
+            <li><a href="#sobre" data-rota="sobre"><svg class="ic" viewBox="0 0 24 24"><use href="#i-casa"/></svg>Sobre a oficina</a></li>
+            <li><a href="#especialidades" data-rota="especialidades"><svg class="ic" viewBox="0 0 24 24"><use href="#i-escudo"/></svg>Especialidades</a></li>
+            <li><a href="#atendimento" data-rota="atendimento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-lista"/></svg>Como atendemos</a></li>
+            <li><a href="#equipe" data-rota="equipe"><svg class="ic" viewBox="0 0 24 24"><use href="#i-pessoas"/></svg>Equipe</a></li>
+          </ul>
+        </li>
+        <li class="tem-sub" data-grupo="servicos">
+          <button class="abre-sub" type="button" aria-expanded="false" aria-controls="sub-servicos">Serviços <svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button>
+          <ul class="sub largo" id="sub-servicos"></ul>
+        </li>
+        <li><a href="#pacotes" data-rota="pacotes">Pacotes</a></li>
+        <li><a href="#galeria" data-rota="galeria">Galeria</a></li>
+        <li><a href="#avaliacoes" data-rota="avaliacoes">Avaliações</a></li>
+        <li><a href="#dicas" data-rota="dicas">Dicas</a></li>
+        <li><a href="#contato" data-rota="contato">Contato</a></li>
+      </ul>
+      <div class="menu-acoes-movel">
+        <a class="btn btn-laranja" href="#agendar"><svg class="ic" viewBox="0 0 24 24"><use href="#i-calendario"/></svg>Agendar horário</a>
+        <a class="btn btn-zap" href="#orcamento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-lista"/></svg>Pedir orçamento</a>
+      </div>
     </nav>
-    <a class="btn btn-amarelo topo-ligar" data-tel href="tel:+5567981050751">
-      <svg aria-hidden="true"><use href="#i-tel"/></svg><span>Ligar agora</span>
-    </a>
-    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
-      <span></span><span></span><span></span>
-    </button>
+
+    <div class="topo-acoes">
+      <a class="btn btn-zap btn-pq" href="#orcamento" aria-label="Pedir orçamento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-lista"/></svg><span>Orçamento</span></a>
+      <a class="btn btn-laranja btn-pq" href="#agendar">Agendar</a>
+    </div>
+    <button class="btn-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span class="barras"><i></i><i></i><i></i></span></button>
   </div>
 </header>
+<div class="menu-fundo" id="menu-fundo"></div>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 
-<div class="aviso-topo" id="aviso-topo" role="status" hidden><p><svg aria-hidden="true"><use href="#i-alerta"/></svg><span></span></p></div>
+<!-- ===================== INÍCIO ===================== -->
+<div class="pagina" data-pagina="inicio">
+  <section class="hero" aria-labelledby="titulo-hero">
+    <div class="hero-foto" id="hero-foto"><img src="fotos/hero.webp" alt="Carro suspenso no elevador dentro de uma oficina mecânica, com mecânico ao lado" fetchpriority="high"></div>
+    <div class="wrap hero-in">
+      <div class="anima-entrada">
+        <span class="chapeu">Mecânica automotiva · Revisão e reparos</span>
+        <h1 id="titulo-hero">Seu carro em boas mãos.</h1>
+        <p class="sub">Revisão, freios, suspensão, motor, elétrica, ar-condicionado e embreagem num lugar só. Você explica o problema no WhatsApp e recebe o orçamento antes de qualquer serviço.</p>
+        <div class="hero-acoes">
+          <a class="btn btn-laranja" href="#agendar"><svg class="ic" viewBox="0 0 24 24"><use href="#i-calendario"/></svg>Agendar horário</a>
+          <a class="btn btn-zap" href="#orcamento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-lista"/></svg>Pedir orçamento</a>
+        </div>
+        <div class="hero-confianca">
+          <span><span class="estrelas" data-estrelas></span><b data-campo="nota">4,9</b> no Google · <span data-campo="totalAvaliacoes">56</span> avaliações</span>
+          <span><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-pino"/></svg><span data-campo="endereco">R. Geny Martins Reinaldth</span></span>
+          <span class="status-aberto" data-status><i></i><span>Horário de atendimento</span></span>
+        </div>
+      </div>
+    </div>
+    <a class="rolar" href="#destaques">Role para ver</a>
+  </section>
 
-<!-- ===== Início ===== -->
-<section class="hero" id="inicio">
-  <div class="hero-in">
-    <div class="hero-txt">
-      <p class="selo-vivo"><span class="ponto" aria-hidden="true"></span><span id="relogio">Atendimento 24 horas</span></p>
-      <h1>Pneu furou?<br><span class="realce">O GG vai até você.</span></h1>
-      <p class="hero-sub">Borracharia e oficina móvel em Nova Andradina – MS. Atendimento <strong>24 horas</strong>, de dia, de noite e de madrugada.</p>
+  <section class="diferenciais" id="destaques" aria-label="Por que escolher a oficina">
+    <ul class="wrap" id="lista-diferenciais"></ul>
+  </section>
+
+  <section class="secao">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Serviços</span><h2>Do barulho no freio à luz da injeção acesa.</h2></div>
+        <p>São 8 serviços. Cada um tem a sua página, com os sinais de que o carro precisa dele e o botão para pedir orçamento.</p>
+      </div>
+      <div class="grade-serv" id="grade-inicio"></div>
+    </div>
+  </section>
+
+  <section class="secao escura">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Como atendemos</span><h2>Do primeiro contato até a entrega da chave.</h2></div>
+        <p>Você sabe o que vai ser feito e quanto custa antes de a gente começar. <span class="selo-confirmar">etapas a confirmar</span></p>
+      </div>
+      <ol class="processo" data-processo></ol>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap dividido">
+      <div class="foto-com-selo revela">
+        <figure class="foto revela-img" data-foto="diagnostico"><img alt="Mecânico segurando um aparelho de diagnóstico ligado ao carro" loading="lazy" decoding="async"></figure>
+        <div class="selo-flutua"><strong data-campo="nota">4,9</strong><span>de nota no Google, com <span data-campo="totalAvaliacoes">56</span> avaliações de clientes</span></div>
+      </div>
+      <div class="revela">
+        <span class="chapeu">Especialidades</span>
+        <h2>Diagnóstico antes de trocar peça.</h2>
+        <ul class="lista-check" id="lista-especialidades-inicio"></ul>
+        <a class="link-seta" href="#especialidades">Ver todas as especialidades <svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="campanha" id="bloco-campanha">
+    <figure class="foto" data-foto="estrada"><img alt="" loading="lazy" decoding="async"></figure>
+    <div class="wrap revela">
+      <span class="chapeu">Época de viagem</span>
+      <h2 data-campanha="titulo"></h2>
+      <p data-campanha="texto"></p>
       <div class="hero-acoes">
-        <a class="btn btn-amarelo btn-grande" data-tel href="tel:+5567981050751">
-          <svg aria-hidden="true"><use href="#i-tel"/></svg>
-          <span><small>Ligar agora</small><span data-tel-txt>(67) 98105-0751</span></span>
-        </a>
-        <a class="btn btn-zap btn-grande" data-zap href="https://wa.me/5567981050751">
-          <svg aria-hidden="true"><use href="#i-zap"/></svg>
-          <span><small>Mandar mensagem</small>WhatsApp</span>
-        </a>
+        <a class="btn btn-laranja" data-campanha="agendar" href="#agendar">Agendar check-up</a>
+        <a class="btn btn-contorno" href="#pacote-viagem" style="color:#fff">O que a gente confere</a>
       </div>
-      <a class="nota" href="https://www.google.com/maps/search/?api=1&amp;query=borracharia+e+oficina+m%C3%B3vel+do+GG+24h+Nova+Andradina+MS" target="_blank" rel="noopener">
-        <span class="estrelas" aria-hidden="true">★★★★★</span>
-        <span><b data-nota>4,9</b> no Google · <span data-total>56</span> avaliações</span>
-      </a>
     </div>
-    <div class="hero-arte" aria-hidden="true">
-      <div class="pneu-grande">
-        <svg viewBox="0 0 400 400"><use href="#arte-pneu"/></svg>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Pacotes de manutenção</span><h2>Para quem prefere resolver tudo de uma vez.</h2></div>
+        <p>O preço sai no orçamento, depois de ver o carro. <span class="selo-confirmar">itens a confirmar</span></p>
       </div>
-      <figure class="hero-foto" id="hero-foto" hidden><img alt="" width="640" height="640" decoding="async"></figure>
-      <div class="placa-24"><b>24</b><span>horas</span></div>
+      <div class="pacotes" data-pacotes></div>
     </div>
-  </div>
-  <div class="faixa-estrada" aria-hidden="true"></div>
-</section>
+  </section>
 
-<!-- ===== Faixa de destaques ===== -->
-<section class="destaques" aria-label="Destaques">
-  <ul>
-    <li><svg aria-hidden="true"><use href="#i-relogio"/></svg><span><b>24 horas</b>a qualquer hora</span></li>
-    <li><svg aria-hidden="true"><use href="#i-pino"/></svg><span><b>Vai até você</b>oficina móvel</span></li>
-    <li><svg aria-hidden="true"><use href="#i-estrela"/></svg><span><b>Nota <span data-nota>4,9</span></b><span data-total>56</span> avaliações no Google</span></li>
-    <li><svg aria-hidden="true"><use href="#i-cidade"/></svg><span><b>Nova Andradina</b>Mato Grosso do Sul</span></li>
-  </ul>
-</section>
-
-<!-- ===== Socorro rápido ===== -->
-<section class="socorro secao" id="socorro" aria-labelledby="socorro-tit">
-  <div class="secao-in socorro-in">
-    <div class="socorro-txt">
-      <p class="sobre-tit">Parou na rua agora?</p>
-      <h2 id="socorro-tit">Peça ajuda em três toques</h2>
-      <p>Escolha o que aconteceu, mande onde você está e a mensagem sai pronta no WhatsApp do GG. Assim ele já sai sabendo o que levar.</p>
-      <p class="aviso-privado" id="aviso-privado"><svg aria-hidden="true"><use href="#i-cadeado"/></svg><span>Nada fica salvo neste site. A mensagem vai direto do seu celular para o WhatsApp.</span></p>
+  <section class="secao">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Avaliações</span><h2>O que os clientes dizem no Google.</h2></div>
+      </div>
+      <div data-nota-google class="revela"></div>
     </div>
+  </section>
 
-    <form class="cartao-socorro" id="form-socorro" novalidate>
-      <fieldset>
-        <legend><span class="num">1</span>O que aconteceu?</legend>
-        <div class="opcoes" role="group">
-          <label class="opcao"><input type="radio" name="problema" value="Pneu furado"><span>Pneu furado</span></label>
-          <label class="opcao"><input type="radio" name="problema" value="Pneu estourado"><span>Pneu estourado</span></label>
-          <label class="opcao"><input type="radio" name="problema" value="Estou sem estepe ou o estepe está vazio"><span>Sem estepe</span></label>
-          <label class="opcao"><input type="radio" name="problema" value="O veículo não liga"><span>Não liga</span></label>
-          <label class="opcao"><input type="radio" name="problema" value="Outro problema"><span>Outro problema</span></label>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Galeria</span><h2>Por dentro da oficina.</h2></div>
+        <a class="link-seta" href="#galeria">Ver a galeria completa <svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></a>
+      </div>
+      <div class="faixa-fotos" id="faixa-galeria"></div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap">
+      <div class="cabeca-secao revela">
+        <div><span class="chapeu">Dicas de manutenção</span><h2>Para cuidar do carro entre uma visita e outra.</h2></div>
+        <div class="carrossel-nav" data-nav-carrossel="dicas-inicio">
+          <button type="button" data-dir="-1" aria-label="Dica anterior"><svg class="ic" viewBox="0 0 24 24"><use href="#i-esq"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Próxima dica"><svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></button>
         </div>
-      </fieldset>
-
-      <fieldset>
-        <legend><span class="num">2</span>Qual é o veículo?</legend>
-        <input class="campo" type="text" name="veiculo" maxlength="80" placeholder="Ex.: carro, moto, caminhonete, modelo e cor" autocomplete="off">
-      </fieldset>
-
-      <fieldset>
-        <legend><span class="num">3</span>Onde você está?</legend>
-        <button type="button" class="btn btn-linha btn-local" id="btn-local">
-          <svg aria-hidden="true"><use href="#i-mira"/></svg><span>Usar minha localização</span>
-        </button>
-        <p class="local-status" id="local-status" role="status" aria-live="polite"></p>
-        <input class="campo" type="text" name="referencia" maxlength="140" placeholder="Ou escreva a rua, o bairro ou um ponto de referência" autocomplete="off">
-      </fieldset>
-
-      <fieldset class="so-servidor" hidden>
-        <legend><span class="num">4</span>Seus dados</legend>
-        <div class="duplo">
-          <label class="rot">Seu nome<input class="campo" type="text" name="nome" maxlength="80" autocomplete="given-name"></label>
-          <label class="rot">Seu telefone<input class="campo" type="tel" name="telefone" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="(67) 9 0000-0000"></label>
-        </div>
-        <label class="marcar"><input type="checkbox" name="consentimento"><span>Autorizo o GG a guardar este chamado por até 90 dias para me atender.</span></label>
-        <input class="isca" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
-      </fieldset>
-
-      <p class="erro" id="erro-socorro" role="alert" hidden></p>
-      <button type="submit" class="btn btn-zap btn-cheio">
-        <svg aria-hidden="true"><use href="#i-zap"/></svg><span>Enviar pelo WhatsApp</span>
-      </button>
-      <div class="enviado" id="enviado" role="status" hidden>
-        <p class="enviado-tit" id="enviado-tit">Mensagem pronta</p>
-        <p id="enviado-txt"></p>
-        <a class="btn btn-zap btn-cheio" id="enviado-zap" href="#"><svg aria-hidden="true"><use href="#i-zap"/></svg><span>Abrir o WhatsApp</span></a>
       </div>
-      <p class="ou-ligue">Prefere falar? <a data-tel href="tel:+5567981050751">Ligue para <span data-tel-txt>(67) 98105-0751</span></a></p>
-    </form>
-  </div>
-</section>
+      <div class="carrossel"><div class="carrossel-trilho" id="dicas-inicio" tabindex="0" aria-label="Dicas de manutenção"></div></div>
+    </div>
+  </section>
 
-<!-- ===== Serviços ===== -->
-<section class="secao servicos" id="servicos" aria-labelledby="serv-tit">
-  <div class="secao-in">
-    <p class="sobre-tit">Serviços</p>
-    <h2 id="serv-tit">Borracharia e mecânica onde você estiver</h2>
-    <p class="intro">O GG trabalha com borracharia e oficina móvel: em vez de você levar o carro, o atendimento vai até o lugar onde ele parou.</p>
+  <section class="secao cinza">
+    <div class="wrap dividido">
+      <div class="revela">
+        <span class="chapeu">Dúvidas</span>
+        <h2>Perguntas que a gente mais ouve.</h2>
+        <p style="margin:16px 0 24px;color:var(--suave)">Não achou a sua? Mande no WhatsApp.</p>
+        <a class="link-seta" href="#duvidas">Ver todas as dúvidas <svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></a>
+      </div>
+      <div class="acordeao revela" data-faq-inicio></div>
+    </div>
+  </section>
 
-    <div class="grade-serv">
-      <article class="serv" data-serv="furo">
-        <svg class="serv-ic" aria-hidden="true"><use href="#i-furo"/></svg>
-        <h3 data-c="nome">Pneu furado</h3>
-        <p data-c="resumo">Conserto do pneu no próprio local, quando o furo permite reparo.</p>
-        <p class="preco" data-c="preco" hidden></p>
+  <section class="secao">
+    <div class="wrap">
+      <div class="cta-final revela">
+        <div><h2>Seu carro está dando sinal?</h2><p>Conte o que está acontecendo. A gente responde com o próximo passo e o orçamento.</p></div>
+        <div class="hero-acoes">
+          <a class="btn btn-claro" href="#orcamento">Pedir orçamento</a>
+          <a class="btn btn-escuro" href="#agendar">Agendar horário</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== SOBRE ===================== -->
+<div class="pagina" data-pagina="sobre">
+  <section class="banner">
+    <figure class="foto" data-foto="oficina"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>A oficina</li></ol></nav>
+      <h1>Uma oficina de bairro com cuidado de verdade.</h1>
+      <p class="sub">A oficina atende 24 horas, todos os dias, com hora marcada pelo site ou pelo WhatsApp.</p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap dividido">
+      <div class="revela">
+        <span class="chapeu">Nossa história</span>
+        <h2>Como a oficina começou.</h2>
+        <p style="margin-top:18px" class="confirmar">Aqui entra a história da oficina: em que ano abriu, quem fundou, como era no começo e o que mudou desde então. Esse texto precisa vir da própria oficina.</p>
+        <p style="margin-top:14px">O nome diz o jeito de trabalhar: entender o que o carro tem antes de mexer, explicar ao dono o que foi encontrado e só fazer o serviço que ele aprovar.</p>
+        <div class="hero-acoes" style="margin-top:26px"><a class="btn btn-escuro" href="#atendimento">Ver como atendemos</a></div>
+      </div>
+      <figure class="foto alta revela-img" data-foto="tecnicoMotor"><img alt="Mecânico com tablet conferindo o motor de um carro com o capô aberto" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="numeros revela" data-numeros></div>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--suave)">Números da ficha da oficina no Google e do horário de atendimento.</p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap">
+      <div class="cabeca-secao revela"><div><span class="chapeu">Missão, visão e valores</span><h2>O que guia o trabalho.</h2></div><p><span class="selo-confirmar">texto a confirmar</span></p></div>
+      <div class="cartoes" data-valores></div>
+    </div>
+  </section>
+  <section class="secao escura">
+    <div class="wrap dividido inverte">
+      <div class="revela">
+        <span class="chapeu">Estrutura e tecnologia</span>
+        <h2>Equipamento certo para cada serviço.</h2>
+        <ul class="lista-check" data-estrutura></ul>
+        <a class="btn btn-claro" href="#galeria">Ver fotos da estrutura</a>
+      </div>
+      <figure class="foto revela-img" data-foto="elevador"><img alt="Carro no elevador e dois mecânicos conversando embaixo" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="secao so-rascunho">
+    <div class="wrap">
+      <div class="cabeca-secao"><div><span class="chapeu">Linha do tempo</span><h2>Os marcos da oficina.</h2></div><p>Este bloco só aparece no rascunho. Quando a oficina mandar os anos e os marcos (abertura, mudança de endereço, novos equipamentos), ele entra no site.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ESPECIALIDADES ===================== -->
+<div class="pagina" data-pagina="especialidades">
+  <section class="banner">
+    <figure class="foto" data-foto="diagnostico"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li><a href="#sobre">A oficina</a></li><li>Especialidades</li></ol></nav>
+      <h1>Especialidades e diferenciais.</h1>
+      <p class="sub">O que faz a diferença na hora de cuidar do seu carro.</p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap">
+      <div class="cartoes" data-especialidades></div>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="cabeca-secao"><div><span class="chapeu">Marcas atendidas</span><h2>Carros que a gente atende.</h2></div></div>
+      <div data-marcas></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== COMO ATENDEMOS ===================== -->
+<div class="pagina" data-pagina="atendimento">
+  <section class="banner">
+    <figure class="foto" data-foto="tecnicoTablet"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li><a href="#sobre">A oficina</a></li><li>Como atendemos</li></ol></nav>
+      <h1>Como funciona o atendimento.</h1>
+      <p class="sub">Do primeiro contato até a entrega, você sabe em que pé está o seu carro.</p>
+    </div>
+  </section>
+  <section class="secao escura">
+    <div class="wrap">
+      <p style="margin-bottom:34px"><span class="selo-confirmar">etapas a confirmar com a oficina</span></p>
+      <ol class="processo" data-processo></ol>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap cta-final">
+      <div><h2>Pronto para começar?</h2><p>O primeiro passo é contar o que o carro está fazendo.</p></div>
+      <div class="hero-acoes"><a class="btn btn-claro" href="#orcamento">Pedir orçamento</a><a class="btn btn-escuro" href="#agendar">Agendar horário</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== EQUIPE ===================== -->
+<div class="pagina" data-pagina="equipe">
+  <section class="banner">
+    <figure class="foto" data-foto="bancada"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li><a href="#sobre">A oficina</a></li><li>Equipe</li></ol></nav>
+      <h1>Quem cuida do seu carro.</h1>
+      <p class="sub">As pessoas por trás de cada serviço.</p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap">
+      <div class="grade-equipe" data-equipe></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== SERVIÇOS ===================== -->
+<div class="pagina" data-pagina="servicos">
+  <section class="banner">
+    <figure class="foto" data-foto="embaixo"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Serviços</li></ol></nav>
+      <h1>Serviços da oficina.</h1>
+      <p class="sub">Escolha um serviço para ver quando trazer o carro, o que é feito e como pedir orçamento.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="abas" role="tablist" aria-label="Filtrar serviços" id="abas-servicos"></div>
+      <div class="grade-serv" id="grade-servicos" role="tabpanel"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PÁGINA DE UM SERVIÇO ===================== -->
+<div class="pagina" data-pagina="servico" id="pagina-servico">
+  <section class="banner">
+    <figure class="foto" id="sv-foto"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li id="sv-trilha"></li></ol></nav>
+      <h1 id="sv-titulo"></h1>
+      <p class="sub" id="sv-resumo"></p>
+      <div class="hero-acoes">
+        <a class="btn btn-zap" id="sv-orc" href="#orcamento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-lista"/></svg>Pedir orçamento</a>
+        <a class="btn btn-contorno" id="sv-agendar" style="color:#fff"><svg class="ic" viewBox="0 0 24 24"><use href="#i-calendario"/></svg>Agendar este serviço</a>
+      </div>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap serv-layout">
+      <div>
+        <div class="bloco-serv revela"><h2>Como funciona</h2><p id="sv-descricao" style="font-size:17.5px"></p></div>
+        <div class="bloco-serv revela"><h2>Sinais de que o carro precisa</h2><ul class="sinais" id="sv-sinais"></ul></div>
+        <div class="bloco-serv revela"><h2>O que a gente faz <span class="selo-confirmar">a confirmar</span></h2><ul class="lista-check" id="sv-faz"></ul></div>
+        <div class="bloco-serv revela"><h2>Etapas do serviço <span class="selo-confirmar">a confirmar</span></h2><ol class="etapas" id="sv-etapas"></ol></div>
+        <div class="bloco-serv revela"><h2>Por que não deixar para depois</h2><div class="beneficios" id="sv-beneficios"></div></div>
+        <div class="bloco-serv revela"><h2>Dúvidas sobre este serviço</h2><div class="acordeao" id="sv-duvidas"></div></div>
+        <div class="bloco-serv revela"><h2>Serviços relacionados</h2><div class="chips" id="sv-relacionados"></div></div>
+      </div>
+      <aside class="serv-lateral">
+        <div class="caixa escura">
+          <h3>Orçamento deste serviço</h3>
+          <p style="font-size:15px">Mande uma foto ou um vídeo do problema. O valor sai depois de ver o carro.</p>
+          <a class="btn btn-zap" id="sv-zap2"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Chamar no WhatsApp</a>
+          <a class="btn btn-contorno" id="sv-agendar2" style="color:#fff">Agendar horário</a>
+        </div>
+        <div class="caixa">
+          <h3>Equipamentos usados <span class="selo-confirmar">a confirmar</span></h3>
+          <ul class="lista-check" id="sv-equip" style="margin:12px 0 0;font-size:15px"></ul>
+        </div>
+        <div class="caixa">
+          <h3>O que os clientes dizem</h3>
+          <p style="font-size:15px;color:var(--suave)">Nota <b data-campo="nota" style="color:var(--tinta)">4,9</b> no Google, com <span data-campo="totalAvaliacoes">56</span> avaliações.</p>
+          <a class="link-seta" data-link="google" style="margin-top:10px">Ler as avaliações <svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PACOTES ===================== -->
+<div class="pagina" data-pagina="pacotes">
+  <section class="banner">
+    <figure class="foto" data-foto="capo"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Pacotes</li></ol></nav>
+      <h1>Pacotes de manutenção.</h1>
+      <p class="sub">Combinações de serviços para revisar o carro de uma vez. O preço sai no orçamento, porque depende do modelo e do estado do carro.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <p style="margin-bottom:24px"><span class="selo-confirmar">itens de cada pacote a confirmar com a oficina</span></p>
+      <div class="pacotes" data-pacotes></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== AGENDAR ===================== -->
+<div class="pagina" data-pagina="agendar">
+  <section class="banner">
+    <figure class="foto" data-foto="roda"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Agendar</li></ol></nav>
+      <h1>Agende um horário.</h1>
+      <p class="sub">Escolha o serviço, o carro, o dia e o horário. No fim, o pedido vai pronto para o WhatsApp da oficina, que confirma a vaga.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <form class="assistente" id="form-agendar" novalidate>
+        <div class="assist-topo">
+          <ol class="passos-nomes" aria-label="Etapas"><li>Serviço</li><li>Carro</li><li>Dia</li><li>Horário</li><li>Observações</li><li>Revisar</li></ol>
+          <div class="progresso" role="progressbar" aria-label="Progresso do agendamento" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        </div>
+        <div class="assist-corpo">
+          <fieldset class="etapa-assist" data-etapa="servico">
+            <legend class="oculto">Serviço</legend>
+            <h3>Qual serviço você precisa?</h3><p class="dica">Pode escolher mais de um.</p>
+            <div class="opcoes" data-opcoes-servico="ag-serv" data-multiplo="1"></div>
+            <p class="msg-erro" data-erro="servico"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escolha pelo menos um serviço.</p>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="carro">
+            <legend class="oculto">Carro</legend>
+            <h3>Qual é o carro?</h3><p class="dica">Ajuda a oficina a separar as peças certas.</p>
+            <div class="campos">
+              <div class="campo"><label for="ag-marca">Marca</label><div class="combo"><input id="ag-marca" data-combo="marcas" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ag-marca-lista" required autocomplete="off" placeholder="Escreva ou escolha"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de marcas"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="ag-marca-lista" role="listbox" aria-label="Marca" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha a marca.</span></div>
+              <div class="campo"><label for="ag-modelo">Modelo</label><div class="combo"><input id="ag-modelo" data-combo="modelos" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ag-modelo-lista" required autocomplete="off" placeholder="Ex.: Onix, HB20, Strada" data-marca-de="ag-marca"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de modelos"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="ag-modelo-lista" role="listbox" aria-label="Modelo" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha o modelo.</span></div>
+              <div class="campo"><label for="ag-ano">Ano</label><div class="combo"><input id="ag-ano" data-combo="anos" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ag-ano-lista" required autocomplete="off" placeholder="Ex.: 2018" inputmode="numeric" maxlength="4"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de anos"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="ag-ano-lista" role="listbox" aria-label="Ano" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha um ano válido.</span></div>
+              <div class="campo"><label for="ag-versao">Versão ou motor <span class="opc">(opcional)</span></label><input id="ag-versao" placeholder="Ex.: 1.0 turbo, 1.6 flex" autocomplete="off"></div>
+            </div>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="dia">
+            <legend class="oculto">Dia</legend>
+            <h3>Que dia fica bom?</h3><p class="dica">Dias em que a oficina fecha e dias que já passaram ficam desativados.</p>
+            <div class="calendario" id="calendario"></div>
+            <p class="msg-erro" data-erro="dia"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escolha um dia.</p>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="hora">
+            <legend class="oculto">Horário</legend>
+            <h3>Qual horário você prefere?</h3><p class="dica" id="dia-escolhido"></p>
+            <div id="horarios"></div>
+            <p class="msg-erro" data-erro="hora"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escolha um horário.</p>
+            <div class="aviso-suave"><svg class="ic" viewBox="0 0 24 24"><use href="#i-info"/></svg><span>Este é o horário que você prefere. A oficina confirma pelo WhatsApp se a vaga está livre.</span></div>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="obs">
+            <legend class="oculto">Observações</legend>
+            <h3>Quer contar mais alguma coisa?</h3><p class="dica" data-txt-servidor="Tudo aqui é opcional. Seu nome e seu WhatsApp ficam para o último passo.">Tudo aqui é opcional. Não pedimos nome, telefone nem e-mail: a conversa acontece no seu WhatsApp.</p>
+            <div class="campos">
+              <div class="campo inteiro"><label for="ag-obs">O que o carro está fazendo <span class="opc">(opcional)</span></label><textarea id="ag-obs" placeholder="Ex.: chiado ao frear de manhã, luz do óleo acendeu ontem"></textarea></div>
+              <div class="campo inteiro"><span style="font-weight:600;font-size:14.5px;color:var(--tinta)">Como prefere o retorno?</span>
+                <div class="opcoes" style="margin-top:6px">
+                  <label class="opcao"><input type="radio" name="ag-retorno" value="Mensagem no WhatsApp" checked><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Mensagem</span></label>
+                  <label class="opcao"><input type="radio" name="ag-retorno" value="Ligação"><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-telefone"/></svg>Ligação</span></label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="revisar">
+            <legend class="oculto">Revisar</legend>
+            <h3>Confira o pedido.</h3><p class="dica">Toque em Alterar para mudar alguma coisa.</p>
+            <dl class="resumo" id="resumo-agendar"></dl>
+            <div class="aviso-suave"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span data-txt-servidor="Toque em Enviar pedido e a oficina recebe na hora. Se preferir, mande pelo WhatsApp: aí nada fica salvo no site.">Ao enviar, o WhatsApp abre com esta mensagem pronta. Nada fica salvo no site.</span></div>
+            <div class="dados-contato" data-so-servidor hidden>
+              <h4>Seus dados para a oficina responder</h4>
+              <div class="campos">
+                <div class="campo"><label for="ag-nome">Seu nome</label><input id="ag-nome" autocomplete="given-name" maxlength="80" placeholder="Ex.: Maria"><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva seu nome.</span></div>
+                <div class="campo"><label for="ag-zap">Seu WhatsApp com DDD</label><input id="ag-zap" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="(67) 99999-9999"><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Informe o número com DDD.</span></div>
+              </div>
+              <label class="consentimento"><input type="checkbox" id="ag-consent"><span>Autorizo a oficina a guardar meu nome, meu WhatsApp e os dados deste pedido para me responder. Eles são apagados em até 90 dias. <a href="#privacidade">Política de privacidade</a></span></label>
+              <p class="msg-erro" data-erro="consent"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Marque a caixa para enviar pelo site, ou mande pelo WhatsApp.</p>
+              <div class="isca" aria-hidden="true"><label>Não preencha <input name="site" tabindex="-1" autocomplete="off"></label></div>
+              <p class="erro-envio" data-erro-envio role="alert" hidden></p>
+            </div>
+          </fieldset>
+          <div class="etapa-assist" data-etapa="fim">
+            <div class="sucesso">
+              <div class="circulo"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+              <h3 data-txt-site="Pedido recebido pela oficina.">Pedido pronto no seu WhatsApp.</h3>
+              <p data-txt-site="A oficina confirma o dia e o horário com você pelo WhatsApp. Guarde o código do pedido:">Se a conversa não abriu, toque em Abrir de novo. Use este código se precisar falar do pedido:</p>
+              <span class="codigo" id="codigo-agendar"></span>
+              <ul class="proximos">
+                <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span data-txt-site="Você não precisa fazer mais nada agora.">Envie a mensagem no WhatsApp.</span></li>
+                <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span data-txt-site="O horário só vale depois que a oficina confirmar.">A oficina confirma o dia e o horário com você.</span></li>
+                <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span data-txt-site="Para remarcar ou cancelar, chame a oficina no WhatsApp e informe o código.">Se precisar remarcar ou cancelar, avise na mesma conversa.</span></li>
+              </ul>
+              <div class="hero-acoes" style="justify-content:center;margin-top:26px">
+                <a class="btn btn-zap" id="ag-reabrir"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span data-txt-site="Avisar também no WhatsApp">Abrir de novo</span></a>
+                <button class="btn btn-contorno" type="button" data-copiar="agendar">Copiar resumo</button>
+                <button class="btn btn-contorno" type="button" data-recomecar="agendar">Novo agendamento</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="assist-rodape">
+          <button class="btn btn-contorno" type="button" data-voltar>Voltar</button>
+          <button class="btn btn-escuro" type="button" data-avancar>Continuar</button>
+          <a class="btn btn-zap" data-enviar hidden><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span data-txt-servidor="Mandar pelo WhatsApp">Enviar pelo WhatsApp</span></a>
+          <button class="btn btn-laranja" type="button" data-enviar-site hidden><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Enviar pedido</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ORÇAMENTO ===================== -->
+<div class="pagina" data-pagina="orcamento">
+  <section class="banner">
+    <figure class="foto" data-foto="capo"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Orçamento</li></ol></nav>
+      <h1>Peça um orçamento.</h1>
+      <p class="sub">Para quem ainda não sabe qual serviço precisa. Conte o que o carro está fazendo e a oficina responde no WhatsApp.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <form class="assistente" id="form-orcamento" novalidate>
+        <div class="assist-topo">
+          <ol class="passos-nomes" aria-label="Etapas"><li>Carro</li><li>O problema</li><li>Revisar</li></ol>
+          <div class="progresso" role="progressbar" aria-label="Progresso do orçamento" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        </div>
+        <div class="assist-corpo">
+          <fieldset class="etapa-assist" data-etapa="carro">
+            <legend class="oculto">Carro</legend>
+            <h3>Qual é o carro?</h3><p class="dica" data-txt-servidor="Primeiro o carro. Seu nome e seu WhatsApp ficam para o último passo.">Só dados do carro. Não pedimos dados pessoais.</p>
+            <div class="campos">
+              <div class="campo"><label for="or-marca">Marca</label><div class="combo"><input id="or-marca" data-combo="marcas" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="or-marca-lista" required autocomplete="off" placeholder="Escreva ou escolha"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de marcas"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="or-marca-lista" role="listbox" aria-label="Marca" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha a marca.</span></div>
+              <div class="campo"><label for="or-modelo">Modelo</label><div class="combo"><input id="or-modelo" data-combo="modelos" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="or-modelo-lista" required autocomplete="off" placeholder="Ex.: Gol, Corolla, Ka" data-marca-de="or-marca"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de modelos"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="or-modelo-lista" role="listbox" aria-label="Modelo" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha o modelo.</span></div>
+              <div class="campo"><label for="or-ano">Ano</label><div class="combo"><input id="or-ano" data-combo="anos" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="or-ano-lista" required autocomplete="off" placeholder="Ex.: 2018" inputmode="numeric" maxlength="4"><button type="button" class="combo-seta" tabindex="-1" aria-label="Mostrar a lista de anos"><svg class="ic" viewBox="0 0 24 24"><use href="#i-baixo"/></svg></button><ul class="combo-lista" id="or-ano-lista" role="listbox" aria-label="Ano" hidden></ul></div><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva ou escolha um ano válido.</span></div>
+              <div class="campo"><label for="or-km">Quilometragem <span class="opc">(opcional)</span></label><input id="or-km" inputmode="numeric" placeholder="Ex.: 85.000" autocomplete="off"></div>
+            </div>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="problema">
+            <legend class="oculto">O problema</legend>
+            <h3>O que está acontecendo?</h3><p class="dica">Conte com as suas palavras. Enquanto você escreve, mostramos possíveis causas, e você pode acrescentar cada uma ao pedido.</p>
+            <div class="campo inteiro"><label for="or-desc">Descreva o problema</label><textarea id="or-desc" rows="4" placeholder="Ex.: chiado na roda da frente quando eu freio, começou semana passada"></textarea></div>
+            <div class="campo inteiro" style="margin-top:20px"><span class="rotulo-grupo">O que você notou?</span>
+              <div class="opcoes" style="margin-top:8px" data-sintomas></div>
+            </div>
+            <div class="detalhes-prob">
+              <div><span class="rotulo-grupo">Quando acontece?</span><div class="pilulas" data-detalhe="quando" role="group" aria-label="Quando acontece"></div></div>
+              <div><span class="rotulo-grupo">Onde parece ser?</span><div class="pilulas" data-detalhe="onde" role="group" aria-label="Onde parece ser"></div></div>
+              <div><span class="rotulo-grupo">Desde quando?</span><div class="pilulas" data-detalhe="desde" role="group" aria-label="Desde quando"></div></div>
+            </div>
+            <section class="diag" id="diag" aria-labelledby="diag-titulo">
+              <div class="diag-topo"><span class="diag-icone"><svg class="ic" viewBox="0 0 24 24"><use href="#i-scanner"/></svg></span><div><h4 id="diag-titulo">Pré-diagnóstico</h4><p>Possíveis causas para o que você contou. Quem confirma é o mecânico, com o carro na oficina.</p></div></div>
+              <div id="diag-alerta" class="diag-alerta" hidden role="alert"></div>
+              <div id="diag-lista" aria-live="polite"></div>
+              <div id="diag-escolhidas" class="diag-escolhidas" hidden><span class="rotulo-grupo">Acrescentado ao seu pedido</span><div class="pilulas" id="diag-chips"></div></div>
+            </section>
+            <p class="msg-erro" data-erro="problema" style="margin-top:10px"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva o que está acontecendo, marque um sinal ou acrescente uma causa.</p>
+            <div class="campo inteiro" style="margin-top:22px"><span class="rotulo-grupo">Serviço que você acha que precisa <span class="opc">(opcional)</span></span>
+              <div class="opcoes" style="margin-top:8px" data-opcoes-servico="or-serv" data-nao-sei="1"></div>
+            </div>
+            <div class="campo inteiro" style="margin-top:22px"><span style="font-weight:600;font-size:14.5px;color:var(--tinta)">Como prefere o retorno?</span>
+              <div class="opcoes" style="margin-top:6px">
+                <label class="opcao"><input type="radio" name="or-retorno" value="Mensagem no WhatsApp" checked><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Mensagem</span></label>
+                <label class="opcao"><input type="radio" name="or-retorno" value="Ligação"><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-telefone"/></svg>Ligação</span></label>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset class="etapa-assist" data-etapa="revisar">
+            <legend class="oculto">Revisar</legend>
+            <h3>Confira antes de enviar.</h3><p class="dica">Toque em Alterar para mudar alguma coisa.</p>
+            <dl class="resumo" id="resumo-orcamento"></dl>
+            <div class="aviso-suave"><svg class="ic" viewBox="0 0 24 24"><use href="#i-camera"/></svg><span>Fotos e vídeos ajudam muito: um vídeo do barulho ou uma foto da luz no painel. Mande direto na conversa do WhatsApp, depois desta mensagem.</span></div>
+            <div class="dados-contato" data-so-servidor hidden>
+              <h4>Seus dados para a oficina responder</h4>
+              <div class="campos">
+                <div class="campo"><label for="or-nome">Seu nome</label><input id="or-nome" autocomplete="given-name" maxlength="80" placeholder="Ex.: Maria"><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Escreva seu nome.</span></div>
+                <div class="campo"><label for="or-zap">Seu WhatsApp com DDD</label><input id="or-zap" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="(67) 99999-9999"><span class="msg-erro"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Informe o número com DDD.</span></div>
+              </div>
+              <label class="consentimento"><input type="checkbox" id="or-consent"><span>Autorizo a oficina a guardar meu nome, meu WhatsApp e os dados deste pedido para me responder. Eles são apagados em até 90 dias. <a href="#privacidade">Política de privacidade</a></span></label>
+              <p class="msg-erro" data-erro="consent"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-alerta"/></svg>Marque a caixa para enviar pelo site, ou mande pelo WhatsApp.</p>
+              <div class="isca" aria-hidden="true"><label>Não preencha <input name="site" tabindex="-1" autocomplete="off"></label></div>
+              <p class="erro-envio" data-erro-envio role="alert" hidden></p>
+            </div>
+          </fieldset>
+          <div class="etapa-assist" data-etapa="fim">
+            <div class="sucesso">
+              <div class="circulo"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+              <h3 data-txt-site="Pedido recebido pela oficina.">Mensagem pronta no seu WhatsApp.</h3>
+              <p data-txt-site="A oficina responde pelo seu WhatsApp com o orçamento. Se tiver fotos ou vídeos, mande na conversa com o código:">Envie a mensagem e, se puder, mande fotos ou vídeos na mesma conversa. Código do pedido:</p>
+              <span class="codigo" id="codigo-orcamento"></span>
+              <div class="hero-acoes" style="justify-content:center;margin-top:26px">
+                <a class="btn btn-zap" id="or-reabrir"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span data-txt-site="Mandar fotos pelo WhatsApp">Abrir de novo</span></a>
+                <button class="btn btn-contorno" type="button" data-copiar="orcamento">Copiar resumo</button>
+                <button class="btn btn-contorno" type="button" data-recomecar="orcamento">Novo pedido</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="assist-rodape">
+          <button class="btn btn-contorno" type="button" data-voltar>Voltar</button>
+          <button class="btn btn-escuro" type="button" data-avancar>Continuar</button>
+          <a class="btn btn-zap" data-enviar hidden><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span data-txt-servidor="Mandar pelo WhatsApp">Enviar pelo WhatsApp</span></a>
+          <button class="btn btn-laranja" type="button" data-enviar-site hidden><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Enviar pedido</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== GALERIA ===================== -->
+<div class="pagina" data-pagina="galeria">
+  <section class="banner">
+    <figure class="foto" data-foto="ferramentas"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Galeria</li></ol></nav>
+      <h1>Galeria.</h1>
+      <p class="sub">Estrutura, equipamentos e serviços. <span class="confirmar">As fotos de agora são ilustrativas e serão trocadas pelas fotos reais da oficina.</span></p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap">
+      <div class="abas" role="tablist" aria-label="Filtrar fotos" id="abas-galeria"></div>
+      <div class="galeria" id="grade-galeria" role="tabpanel"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== AVALIAÇÕES ===================== -->
+<div class="pagina" data-pagina="avaliacoes">
+  <section class="banner">
+    <figure class="foto" data-foto="roda2"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Avaliações</li></ol></nav>
+      <h1>Avaliações de clientes.</h1>
+      <p class="sub">A nota é a da ficha da oficina no Google. As opiniões completas estão lá, escritas pelos próprios clientes.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div data-nota-google></div>
+      <div class="vazio so-rascunho" style="margin-top:24px"><svg class="ic" viewBox="0 0 24 24"><use href="#i-chat"/></svg>Espaço para trechos de avaliações reais do Google, com o nome que o cliente autorizar. Não colocamos depoimentos inventados.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== DICAS (BLOG) ===================== -->
+<div class="pagina" data-pagina="dicas">
+  <section class="banner">
+    <figure class="foto" data-foto="painel"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Dicas</li></ol></nav>
+      <h1>Dicas de manutenção.</h1>
+      <p class="sub">Textos curtos para entender o seu carro e saber a hora de levar à oficina.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="abas" role="tablist" aria-label="Filtrar dicas" id="abas-dicas"></div>
+      <div class="grade-dicas" id="grade-dicas" role="tabpanel"></div>
+    </div>
+  </section>
+</div>
+
+<div class="pagina" data-pagina="dica" id="pagina-dica">
+  <section class="banner">
+    <figure class="foto" id="dc-foto"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li><a href="#dicas">Dicas</a></li><li id="dc-trilha"></li></ol></nav>
+      <h1 id="dc-titulo"></h1>
+      <div class="meta" id="dc-meta" style="color:rgba(255,255,255,.75);margin-top:16px"></div>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap">
+      <article class="artigo">
+        <div class="corpo-texto" id="dc-corpo"></div>
+        <div class="compartilhar"><b style="color:var(--tinta)">Compartilhar:</b>
+          <a class="btn btn-zap btn-pq" id="dc-compartilhar-zap"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-zap"/></svg>WhatsApp</a>
+          <button class="btn btn-contorno btn-pq" type="button" id="dc-copiar"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-link"/></svg>Copiar link</button>
+        </div>
+        <div class="caixa-cta"><div><h3>Seu carro está com esse problema?</h3><p>Mande uma mensagem e a oficina te diz o próximo passo.</p></div><a class="btn btn-laranja" href="#agendar">Agendar horário</a></div>
+        <h2 style="margin:56px 0 20px;font-size:26px">Outras dicas</h2>
+        <div class="grade-dicas" id="dc-outras"></div>
       </article>
-      <article class="serv" data-serv="troca">
-        <svg class="serv-ic" aria-hidden="true"><use href="#i-troca"/></svg>
-        <h3 data-c="nome">Troca de pneu e estepe</h3>
-        <p data-c="resumo">Troca do pneu danificado pelo estepe, com a roda bem apertada para você seguir viagem.</p>
-        <p class="preco" data-c="preco" hidden></p>
-      </article>
-      <article class="serv" data-serv="calibragem">
-        <svg class="serv-ic" aria-hidden="true"><use href="#i-calibra"/></svg>
-        <h3 data-c="nome">Calibragem</h3>
-        <p data-c="resumo">Pneus na pressão certa, inclusive o estepe, para rodar com segurança.</p>
-        <p class="preco" data-c="preco" hidden></p>
-      </article>
-      <article class="serv" data-serv="socorro">
-        <svg class="serv-ic" aria-hidden="true"><use href="#i-chave"/></svg>
-        <h3 data-c="nome">Socorro mecânico</h3>
-        <p data-c="resumo">Carro parou e não sabe o motivo? O GG vai até você para ver o problema.</p>
-        <p class="preco" data-c="preco" hidden></p>
-      </article>
     </div>
+  </section>
+</div>
 
-    <div class="serv-outro">
-      <p><b>Não achou o seu problema na lista?</b> Chame no WhatsApp e conte o que aconteceu. Foto ou vídeo ajudam.</p>
-      <a class="btn btn-escuro" data-zap href="https://wa.me/5567981050751"><svg aria-hidden="true"><use href="#i-zap"/></svg><span>Perguntar no WhatsApp</span></a>
+<!-- ===================== DÚVIDAS ===================== -->
+<div class="pagina" data-pagina="duvidas">
+  <section class="banner">
+    <figure class="foto" data-foto="tecnicoTablet"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Dúvidas</li></ol></nav>
+      <h1>Perguntas frequentes.</h1>
+      <p class="sub">Busque pela sua dúvida ou escolha um assunto.</p>
     </div>
-  </div>
-</section>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap" style="max-width:900px">
+      <div class="busca"><svg class="ic" viewBox="0 0 24 24"><use href="#i-busca"/></svg><label class="oculto" for="busca-faq">Buscar dúvida</label><input id="busca-faq" type="search" placeholder="Ex.: garantia, horário, pagamento" autocomplete="off"></div>
+      <div class="abas" role="tablist" aria-label="Assuntos" id="abas-faq"></div>
+      <div class="acordeao" id="lista-faq"></div>
+      <div class="vazio" id="faq-vazio" hidden><svg class="ic" viewBox="0 0 24 24"><use href="#i-busca"/></svg>Nenhuma pergunta encontrada. <a data-zap="duvida" style="font-weight:600">Pergunte no WhatsApp</a>.</div>
+    </div>
+  </section>
+</div>
 
-<!-- ===== Como funciona ===== -->
-<section class="secao como" id="como-funciona" aria-labelledby="como-tit">
-  <div class="secao-in">
-    <p class="sobre-tit">Como funciona</p>
-    <h2 id="como-tit">Do chamado ao atendimento</h2>
-    <ol class="passos">
-      <li>
-        <span class="passo-num">01</span>
-        <h3>Você chama</h3>
-        <p>Ligue ou mande mensagem no WhatsApp, a qualquer hora.</p>
-      </li>
-      <li>
-        <span class="passo-num">02</span>
-        <h3>Conta onde está</h3>
-        <p>Mande a sua localização ou um ponto de referência e diga o que aconteceu.</p>
-      </li>
-      <li>
-        <span class="passo-num">03</span>
-        <h3>O GG vai até você</h3>
-        <p>O atendimento é feito no lugar onde o veículo parou.</p>
-      </li>
-    </ol>
-  </div>
-</section>
+<!-- ===================== CONTATO E LOCALIZAÇÃO ===================== -->
+<div class="pagina" data-pagina="contato">
+  <section class="banner">
+    <figure class="foto" data-foto="oficinaMotor"><img alt="" decoding="async"></figure>
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Contato e localização</li></ol></nav>
+      <h1>Contato e localização.</h1>
+      <p class="sub">O jeito mais rápido de falar com a oficina é pelo WhatsApp.</p>
+    </div>
+  </section>
+  <section class="secao cinza">
+    <div class="wrap contato-grade">
+      <div class="caixa" style="padding:clamp(22px,3vw,36px)">
+        <ul class="info-lista">
+          <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-pino"/></svg><div><b>Endereço</b><span data-campo="enderecoCompleto"></span>
+            <div class="acoes-linha"><button class="btn btn-contorno btn-pq" type="button" data-copiar="endereco"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-copiar"/></svg>Copiar endereço</button><a class="btn btn-escuro btn-pq" data-link="rota"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-rota"/></svg>Traçar rota</a></div></div></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><div><b>WhatsApp e telefone</b><span data-campo="telefone"></span>
+            <div class="acoes-linha"><a class="btn btn-zap btn-pq" data-zap="contato"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Mandar mensagem</a><a class="btn btn-contorno btn-pq" data-link="ligar"><svg class="ic ic-p" viewBox="0 0 24 24"><use href="#i-telefone"/></svg>Ligar</a></div></div></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-relogio"/></svg><div style="flex:1"><b>Horário de atendimento</b><span class="status-aberto" data-status style="font-size:14.5px"><i></i><span></span></span><ul class="tabela-horas" data-horarios></ul></div></li>
+          <li data-se-tiver="email"><svg class="ic" viewBox="0 0 24 24"><use href="#i-email"/></svg><div><b>E-mail</b><span data-campo="email"></span></div></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><use href="#i-info"/></svg><div><b>Como chegar</b><span class="confirmar">Ponto de referência, estacionamento e acessibilidade a confirmar com a oficina.</span></div></li>
+        </ul>
+      </div>
+      <div class="mapa" id="mapa">
+        <svg class="ruas" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#1d2126"/>
+          <g stroke="#2b3037" stroke-width="22" fill="none"><path d="M-20 250 L620 170"/><path d="M180 -20 L260 440"/><path d="M420 -20 L380 440"/></g>
+          <g stroke="#262a30" stroke-width="10" fill="none"><path d="M-20 90 L620 60"/><path d="M-20 360 L620 330"/><path d="M70 -20 L110 440"/><path d="M540 -20 L520 440"/></g>
+          <path d="M-20 250 L620 170" stroke="#F26A1B" stroke-opacity=".55" stroke-width="4" fill="none"/>
+          <text x="40" y="236" fill="#8b929c" font-family="Inter" font-size="13" transform="rotate(-7 40 236)">R. Geny M. Reinaldth</text>
+        </svg>
+        <span class="pino" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#i-pino"/></svg></span>
+        <div class="cartao-mapa"><b>Borracharia e Oficina Móvel do GG</b><div data-campo="enderecoCompleto" style="font-size:14.5px;margin-top:4px"></div>
+          <div class="acoes-linha"><a class="btn btn-escuro btn-pq" data-link="mapa">Abrir no Google Maps</a><a class="btn btn-contorno btn-pq" data-link="rota">Como chegar</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="wrap cta-final">
+      <div><h2>Prefere já marcar?</h2><p>Escolha o dia e o horário e mande o pedido pelo WhatsApp.</p></div>
+      <div class="hero-acoes"><a class="btn btn-escuro" href="#agendar">Agendar horário</a></div>
+    </div>
+  </section>
+</div>
 
-<!-- ===== Enquanto espera ===== -->
-<section class="secao espera" aria-labelledby="espera-tit">
-  <div class="secao-in espera-in">
-    <div>
-      <p class="sobre-tit">Enquanto espera</p>
-      <h2 id="espera-tit">Fique em segurança até o socorro chegar</h2>
+<!-- ===================== PRIVACIDADE, TERMOS, COOKIES ===================== -->
+<div class="pagina" data-pagina="privacidade">
+  <section class="banner"><div class="wrap"><nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Privacidade</li></ol></nav><h1>Política de privacidade.</h1><p class="sub" data-txt-servidor="Curta e direta: o que o site guarda, por quanto tempo e como pedir para apagar.">Curta, porque o site quase não lida com dados.</p></div></section>
+  <section class="secao"><div class="wrap texto-legal">
+    <div data-sem-servidor>
+    <h2>O que este site guarda</h2>
+    <p>Nada. O site não tem cadastro, não tem formulário que envia dados para um servidor e não guarda o que você digita nos campos de agendamento ou orçamento. Esses campos só montam o texto da mensagem que você mesmo decide enviar.</p>
     </div>
-    <ul class="dicas">
-      <li><svg aria-hidden="true"><use href="#i-alerta"/></svg><span><b>Ligue o pisca-alerta</b> assim que parar, principalmente à noite.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-triangulo"/></svg><span><b>Coloque o triângulo</b> a uma boa distância atrás do veículo, para quem vem ter tempo de ver.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-pessoa"/></svg><span><b>Saia pelo lado da calçada</b> e espere fora da pista, num lugar seguro.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-tel"/></svg><span><b>Deixe o celular por perto</b> para o GG conseguir falar com você.</span></li>
-    </ul>
-  </div>
-</section>
+    <div data-so-servidor hidden>
+    <h2>O que este site guarda</h2>
+    <p>Só o que você envia pelo botão Enviar pedido, no agendamento ou no orçamento: seu nome, seu WhatsApp, o carro, o serviço, o dia e o horário escolhidos e a descrição do problema. A oficina usa esses dados só para responder e organizar o atendimento, e eles são apagados automaticamente em até 90 dias.</p>
+    <p>Se você escolher mandar pelo WhatsApp, nada fica salvo no site. O site não tem cadastro e não usa cookies de propaganda nem de estatística.</p>
+    <h2>Onde os dados ficam</h2>
+    <p>Nos servidores da Cloudflare, a empresa que hospeda o site. Só a oficina tem acesso, por um painel com senha. Para evitar abuso, o site conta quantos pedidos saem de cada conexão por hora, sem guardar o seu endereço de internet.</p>
+    </div>
+    <h2>WhatsApp e Google Maps</h2>
+    <p>Quando você toca num botão de WhatsApp, a conversa acontece no aplicativo do WhatsApp e segue as regras dele. O mesmo vale para os links do Google Maps. A oficina recebe só o que você enviar na conversa.</p>
+    <h2>Seus direitos</h2>
+    <p>Se você conversou com a oficina e quer saber o que ela guarda sobre você, ou pedir para apagar, fale pelo WhatsApp <span data-campo="telefone"></span>. A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante esse pedido.</p>
+    <p style="font-size:14px;color:var(--suave)">Última atualização: <span data-campo="atualizado"></span>. <span class="confirmar">Texto a revisar com a oficina.</span></p>
+  </div></section>
+</div>
+<div class="pagina" data-pagina="termos">
+  <section class="banner"><div class="wrap"><nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Termos de uso</li></ol></nav><h1>Termos de uso.</h1></div></section>
+  <section class="secao"><div class="wrap texto-legal">
+    <h2>Para que serve o site</h2>
+    <p>Mostrar os serviços da oficina e facilitar o contato. Os textos de dicas são informativos e não substituem a avaliação do carro por um mecânico.</p>
+    <h2>Agendamento e orçamento</h2>
+    <p>O agendamento pelo site é um pedido. O horário só vale depois que a oficina confirma pelo WhatsApp. Os valores de serviço são informados no orçamento, depois de avaliar o carro.</p>
+    <h2>Fotos</h2>
+    <p>Algumas fotos são ilustrativas, de bancos de imagens de uso livre, com os créditos no rodapé.</p>
+    <p style="font-size:14px;color:var(--suave)"><span class="confirmar">Texto a revisar com a oficina.</span></p>
+  </div></section>
+</div>
+<div class="pagina" data-pagina="cookies">
+  <section class="banner"><div class="wrap"><nav class="trilha" aria-label="Você está em"><ol><li><a href="#inicio">Início</a></li><li>Cookies</li></ol></nav><h1>Preferências de cookies.</h1></div></section>
+  <section class="secao"><div class="wrap texto-legal">
+    <p>Este site não usa cookies, nem de propaganda nem de estatística, e as fontes e fotos vêm do próprio site. Por isso não há nada para você ligar ou desligar aqui.</p>
+    <p data-so-servidor hidden>O único cookie é o do login do painel da oficina, usado só pela equipe da oficina para entrar. Quem visita o site não recebe esse cookie.</p>
+    <p>Se um dia o site passar a usar estatísticas de visita, esta página vai ganhar a opção de aceitar ou recusar.</p>
+  </div></section>
+</div>
 
-<!-- ===== Fotos (aparece quando o dono envia fotos pelo painel) ===== -->
-<section class="secao galeria" id="fotos" aria-labelledby="fotos-tit" hidden>
-  <div class="secao-in">
-    <p class="sobre-tit">Fotos</p>
-    <h2 id="fotos-tit">O trabalho do GG</h2>
-    <div class="grade-fotos" id="grade-fotos"></div>
-  </div>
-</section>
-
-<!-- ===== Avaliações ===== -->
-<section class="secao avaliacoes" id="avaliacoes" aria-labelledby="aval-tit">
-  <div class="secao-in aval-in">
-    <div class="aval-nota">
-      <p class="aval-num" data-nota>4,9</p>
-      <p class="estrelas grandes" aria-hidden="true">★★★★★</p>
-      <p class="aval-total"><span data-total>56</span> avaliações no Google</p>
-    </div>
-    <div class="aval-txt">
-      <p class="sobre-tit">Avaliações</p>
-      <h2 id="aval-tit">Quem já foi atendido aprova</h2>
-      <p>Essa é a nota dos clientes no perfil do GG no Google. Leia as avaliações por lá e, se já foi atendido, deixe a sua também.</p>
-      <a class="btn btn-linha-clara" href="https://www.google.com/maps/search/?api=1&amp;query=borracharia+e+oficina+m%C3%B3vel+do+GG+24h+Nova+Andradina+MS" target="_blank" rel="noopener">
-        <svg aria-hidden="true"><use href="#i-estrela"/></svg><span>Ver avaliações no Google</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Dúvidas ===== -->
-<section class="secao duvidas" id="duvidas" aria-labelledby="duv-tit">
-  <div class="secao-in duv-in">
-    <div>
-      <p class="sobre-tit">Dúvidas</p>
-      <h2 id="duv-tit">Perguntas comuns</h2>
-    </div>
-    <div class="lista-duv">
-      <details>
-        <summary>Vocês atendem de madrugada?</summary>
-        <p>Sim. O atendimento é 24 horas, inclusive de madrugada. É só ligar ou chamar no WhatsApp.</p>
-      </details>
-      <details>
-        <summary>Preciso levar o carro até a borracharia?</summary>
-        <p>Não. O GG trabalha como borracharia e oficina móvel e vai até o lugar onde o veículo parou.</p>
-      </details>
-      <details>
-        <summary>Como mando a minha localização?</summary>
-        <p>Use o botão <b>Usar minha localização</b> no pedido de socorro deste site. Ou, no WhatsApp, toque no clipe (ou no +), escolha <b>Localização</b> e envie a localização atual.</p>
-      </details>
-      <details>
-        <summary>Quanto custa o atendimento?</summary>
-        <p>Depende do serviço e de onde você está. Pergunte pelo telefone ou pelo WhatsApp antes do atendimento.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Contato ===== -->
-<section class="secao contato" id="contato" aria-labelledby="cont-tit">
-  <div class="secao-in cont-in">
-    <div class="cont-txt">
-      <p class="sobre-tit">Contato</p>
-      <h2 id="cont-tit">Chame o GG</h2>
-      <dl class="dados">
-        <div><dt>Telefone e WhatsApp</dt><dd><a data-tel href="tel:+5567981050751"><span data-tel-txt>(67) 98105-0751</span></a></dd></div>
-        <div><dt>Horário</dt><dd>Aberto 24 horas</dd></div>
-        <div><dt>Endereço</dt><dd><span data-end>Geny Martins Reinaldth</span><br><span data-cidade>Nova Andradina – MS</span><span data-cep-bloco>, <span data-cep>79756-078</span></span></dd></div>
-      </dl>
-    </div>
-    <div class="cont-acoes">
-      <a class="btn btn-amarelo btn-cheio" data-tel href="tel:+5567981050751"><svg aria-hidden="true"><use href="#i-tel"/></svg><span>Ligar agora</span></a>
-      <a class="btn btn-zap btn-cheio" data-zap href="https://wa.me/5567981050751"><svg aria-hidden="true"><use href="#i-zap"/></svg><span>Chamar no WhatsApp</span></a>
-      <a class="btn btn-linha-clara btn-cheio" href="https://www.google.com/maps/search/?api=1&amp;query=borracharia+e+oficina+m%C3%B3vel+do+GG+24h+Nova+Andradina+MS" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pino"/></svg><span>Ver no Google Maps</span></a>
-    </div>
-  </div>
-</section>
+<!-- ===================== 404 ===================== -->
+<div class="pagina" data-pagina="404">
+  <section class="p404"><div>
+    <strong>404</strong>
+    <h1>Essa página saiu para revisão.</h1>
+    <p>O endereço não existe ou mudou. Volte ao início ou veja os serviços.</p>
+    <div class="hero-acoes" style="justify-content:center"><a class="btn btn-laranja" href="#inicio">Ir para o início</a><a class="btn btn-contorno" href="#servicos" style="color:#fff">Ver serviços</a></div>
+  </div></section>
+</div>
 
 </main>
 
+<!-- ===================== RODAPÉ ===================== -->
 <footer class="rodape">
-  <div class="secao-in rodape-in">
-    <p class="rod-marca"><b>Borracharia e Oficina Móvel do GG 24h</b><br>Mecânico · Borracharia · Oficina móvel · Nova Andradina – MS</p>
-    <p class="rod-redes" id="rod-redes" hidden>
-      <a data-rede="instagram" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
-      <a data-rede="facebook" href="#" target="_blank" rel="noopener" hidden>Facebook</a>
-    </p>
-    <p class="rod-fino">Nota e número de avaliações do perfil da empresa no Google. © <span id="ano">2026</span> Borracharia e Oficina Móvel do GG.</p>
+  <div class="wrap">
+    <div class="rodape-grade">
+      <div>
+        <a class="marca" href="#inicio"><span class="marca-icone" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><use href="#i-chave"/></svg></span><span>BORRACHARIA DO GG<small>e Oficina Móvel 24h</small></span></a>
+        <p>Cuidado completo para o seu carro, com orçamento antes de qualquer serviço.</p>
+        <div class="sociais" id="sociais"></div>
+      </div>
+      <div><h4>Navegação</h4><ul>
+        <li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#equipe">Equipe</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#dicas">Dicas</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
+      <div><h4>Serviços</h4><ul id="rodape-servicos"></ul></div>
+      <div><h4>Atendimento</h4><ul>
+        <li><a href="#agendar">Agendar horário</a></li><li><a href="#orcamento">Pedir orçamento</a></li><li><a href="#pacotes">Pacotes</a></li><li><a href="#atendimento">Como atendemos</a></li><li><a href="#contato">Contato</a></li></ul></div>
+      <div><h4>Contato</h4><ul>
+        <li><a data-zap="contato" data-campo="telefone"></a></li>
+        <li><a data-link="mapa" data-campo="enderecoCompleto"></a></li>
+        <li><ul class="tabela-horas" data-horarios style="font-size:14px"></ul></li></ul></div>
+    </div>
+    <div class="rodape-base">
+      <span>© <span data-campo="ano"></span> Borracharia e Oficina Móvel do GG.</span>
+      <nav aria-label="Informações legais"><a href="#privacidade">Política de privacidade</a><a href="#termos">Termos de uso</a><a href="#cookies">Preferências de cookies</a></nav>
+    </div>
+    <p class="creditos" id="creditos"></p>
   </div>
 </footer>
 
-<!-- Barra fixa no celular -->
-<nav class="barra-celular" aria-label="Contato rápido">
-  <a data-tel href="tel:+5567981050751" class="bc-ligar"><svg aria-hidden="true"><use href="#i-tel"/></svg>Ligar</a>
-  <a href="https://wa.me/5567981050751" data-zap class="bc-zap"><svg aria-hidden="true"><use href="#i-zap"/></svg>WhatsApp</a>
-</nav>
+<!-- ===================== FLUTUANTES ===================== -->
+<div class="zap-flutua" id="zap-flutua">
+  <div class="zap-painel" id="zap-painel" role="dialog" aria-label="Falar com a oficina">
+    <div class="zap-cabeca"><b>Fale com a oficina</b><span class="status-aberto" data-status><i></i><span></span></span></div>
+    <ul>
+      <li><a data-zap="orcamento"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg><span>Pedir orçamento<small>Mensagem pronta no WhatsApp</small></span></a></li>
+      <li><a href="#agendar"><svg class="ic" viewBox="0 0 24 24"><use href="#i-calendario"/></svg><span>Agendar horário<small>Escolha dia e horário</small></span></a></li>
+      <li><a data-link="ligar"><svg class="ic" viewBox="0 0 24 24"><use href="#i-telefone"/></svg><span>Ligar<small data-campo="telefone"></small></span></a></li>
+      <li><a data-link="rota"><svg class="ic" viewBox="0 0 24 24"><use href="#i-rota"/></svg><span>Como chegar<small data-campo="endereco">R. Geny Martins Reinaldth</small></span></a></li>
+    </ul>
+  </div>
+  <button class="zap-botao" id="zap-botao" type="button" aria-expanded="false" aria-controls="zap-painel" aria-label="Abrir opções de contato" data-dica="Fale com a gente"><svg class="ic" viewBox="0 0 24 24"><use href="#i-zap"/></svg></button>
+</div>
+<button class="topo-volta" id="topo-volta" type="button" aria-label="Voltar ao topo"><svg class="ic" viewBox="0 0 24 24"><use href="#i-cima"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg><span></span></div>
 
-<!-- Ícones (traço próprio, sem bibliotecas) -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-btn lb-fechar" type="button" aria-label="Fechar"><svg class="ic" viewBox="0 0 24 24"><use href="#i-x"/></svg></button>
+  <button class="lb-btn lb-ant" type="button" aria-label="Foto anterior"><svg class="ic" viewBox="0 0 24 24"><use href="#i-esq"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-prox" type="button" aria-label="Próxima foto"><svg class="ic" viewBox="0 0 24 24"><use href="#i-seta"/></svg></button>
+</div>
+
+<!-- ===================== ÍCONES ===================== -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
-    <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
-    <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
-    <symbol id="i-pino" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
-    <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></symbol>
-    <symbol id="i-cidade" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13"/><path d="M13.5 10h2M13.5 14h2M13.5 18h2"/></g></symbol>
-    <symbol id="i-mira" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></g></symbol>
-    <symbol id="i-cadeado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></g></symbol>
-    <symbol id="i-furo" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><circle cx="22" cy="24" r="17"/><circle cx="22" cy="24" r="7"/><path d="M34 6l3 6 6-2-3 6 6 3-7 2" stroke-linecap="round"/></g></symbol>
-    <symbol id="i-troca" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="3.5"/><path d="M8 18a17 17 0 0 1 30-6M40 30a17 17 0 0 1-30 6"/><path d="M38 5v7h-7M10 43v-7h7"/></g></symbol>
-    <symbol id="i-calibra" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32a16 16 0 1 1 32 0"/><path d="M24 32l8-10"/><circle cx="24" cy="32" r="3"/><path d="M12 40h24"/></g></symbol>
-    <symbol id="i-chave" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M29.5 9.5a9 9 0 0 0-11.3 11.3L6.5 32.5a3.5 3.5 0 0 0 5 5l11.7-11.7a9 9 0 0 0 11.3-11.3l-5.5 5.5-4.5-1-1-4.5z"/></symbol>
-    <symbol id="i-alerta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 9v5M12 17v.5" stroke-linecap="round"/></g></symbol>
-    <symbol id="i-triangulo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 4 3 19h18z"/><path d="M12 9.5 7.8 16.5h8.4z"/></g></symbol>
-    <symbol id="i-pessoa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 9v6M8 12h8M12 15l-3 6M12 15l3 6"/></g></symbol>
-    <symbol id="i-pneu" viewBox="0 0 48 48">
-      <circle cx="24" cy="24" r="22" fill="#FFC21A"/>
-      <circle cx="24" cy="24" r="17" fill="#141414"/>
-      <circle cx="24" cy="24" r="8.5" fill="none" stroke="#FFC21A" stroke-width="3"/>
-      <circle cx="24" cy="24" r="2.5" fill="#FFC21A"/>
-    </symbol>
-    <!-- Pneu grande do topo -->
-    <symbol id="arte-pneu" viewBox="0 0 400 400">
-      <defs>
-        <radialGradient id="g-borracha" cx="50%" cy="45%" r="55%">
-          <stop offset="0" stop-color="#2c2c2c"/><stop offset=".75" stop-color="#1a1a1a"/><stop offset="1" stop-color="#0d0d0d"/>
-        </radialGradient>
-        <radialGradient id="g-roda" cx="45%" cy="40%" r="60%">
-          <stop offset="0" stop-color="#e9e9e6"/><stop offset=".6" stop-color="#b9bab6"/><stop offset="1" stop-color="#7d7e7a"/>
-        </radialGradient>
-      </defs>
-      <circle cx="200" cy="200" r="190" fill="url(#g-borracha)"/>
-      <g class="banda" fill="#0b0b0b"><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(0.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(5.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(10.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(15.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(20.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(25.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(30.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(35.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(40.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(45.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(50.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(55.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(60.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(65.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(70.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(75.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(80.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(85.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(90.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(95.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(100.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(105.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(110.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(115.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(120.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(125.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(130.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(135.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(140.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(145.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(150.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(155.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(160.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(165.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(170.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(175.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(180.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(185.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(190.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(195.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(200.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(205.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(210.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(215.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(220.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(225.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(230.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(235.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(240.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(245.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(250.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(255.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(260.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(265.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(270.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(275.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(280.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(285.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(290.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(295.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(300.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(305.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(310.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(315.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(320.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(325.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(330.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(335.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(340.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(345.0 200 200)" opacity=".8"/><rect x="192" y="13" width="16" height="30" rx="3" transform="rotate(350.0 200 200)"/><rect x="195" y="46" width="10" height="12" rx="2" transform="rotate(355.0 200 200)" opacity=".8"/></g>
-      <circle cx="200" cy="200" r="150" fill="none" stroke="#262626" stroke-width="4"/>
-      <circle cx="200" cy="200" r="118" fill="#141414"/>
-      <circle cx="200" cy="200" r="108" fill="url(#g-roda)"/>
-      <g class="raios" fill="#141414"><path d="M188 160 Q200 100 212 160 L206 166 Q200 150 194 166 Z" transform="rotate(0 200 200)"/><path d="M176 150 C170 118 186 104 200 102 C214 104 230 118 224 150 C214 140 186 140 176 150 Z" transform="rotate(36 200 200)" opacity=".9"/><path d="M188 160 Q200 100 212 160 L206 166 Q200 150 194 166 Z" transform="rotate(72 200 200)"/><path d="M176 150 C170 118 186 104 200 102 C214 104 230 118 224 150 C214 140 186 140 176 150 Z" transform="rotate(108 200 200)" opacity=".9"/><path d="M188 160 Q200 100 212 160 L206 166 Q200 150 194 166 Z" transform="rotate(144 200 200)"/><path d="M176 150 C170 118 186 104 200 102 C214 104 230 118 224 150 C214 140 186 140 176 150 Z" transform="rotate(180 200 200)" opacity=".9"/><path d="M188 160 Q200 100 212 160 L206 166 Q200 150 194 166 Z" transform="rotate(216 200 200)"/><path d="M176 150 C170 118 186 104 200 102 C214 104 230 118 224 150 C214 140 186 140 176 150 Z" transform="rotate(252 200 200)" opacity=".9"/><path d="M188 160 Q200 100 212 160 L206 166 Q200 150 194 166 Z" transform="rotate(288 200 200)"/><path d="M176 150 C170 118 186 104 200 102 C214 104 230 118 224 150 C214 140 186 140 176 150 Z" transform="rotate(324 200 200)" opacity=".9"/></g>
-      <circle cx="200" cy="200" r="34" fill="#d3d4d0" stroke="#8f908c" stroke-width="3"/>
-      <circle cx="200" cy="200" r="13" fill="#FFC21A"/>
-      <path id="arco-letra" d="M200 200 m-134 0 a134 134 0 1 1 268 0 a134 134 0 1 1 -268 0" fill="none"/><text class="pneu-letra"><textPath href="#arco-letra" startOffset="0">BORRACHARIA DO GG · 24 HORAS · OFICINA MÓVEL · NOVA ANDRADINA · </textPath></text>
-    </symbol>
-  </defs>
+  <symbol id="i-chave" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3V20.5h3.2l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-cima" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-esq" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-check-circ" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.7"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M12 4L2.8 19.5h18.4z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M20 11.6a8.1 8.1 0 0 1-12 7.1L4 20l1.4-3.8A8.1 8.1 0 1 1 20 11.6z"/><path d="M9 8.6c0 3.4 2.9 6.4 6.3 6.4l.9-1.5-1.8-.9-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-.9-1.8-1.5.9"/></symbol>
+  <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></symbol>
+  <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+  <symbol id="i-rota" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></symbol>
+  <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol>
+  <symbol id="i-pessoas" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.5-3.6 3-5.5 6-5.5s5.5 1.9 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6 0 4.5 1.6 5 4.6"/></symbol>
+  <symbol id="i-pessoa" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 21c.7-4.4 3.7-6.8 7.5-6.8s6.8 2.4 7.5 6.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7.5h3.2L9 5h6l1.8 2.5H20V19H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-email" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></symbol>
+  <symbol id="i-face" viewBox="0 0 24 24"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.1H8.7v3h2.6V21"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.3v5.4l4.6-2.7z"/></symbol>
+  <!-- serviços -->
+  <symbol id="i-revisao" viewBox="0 0 24 24"><path d="M9 4.5h6M9.5 3h5v3h-5z"/><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M8.5 11l1.5 1.5L13 9.5M8.5 16.5h7"/></symbol>
+  <symbol id="i-oleo" viewBox="0 0 24 24"><path d="M12 3.5s-5.5 6.3-5.5 10a5.5 5.5 0 0 0 11 0c0-3.7-5.5-10-5.5-10z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="i-freio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><path d="M17.5 5.5a9 9 0 0 1 2 3" stroke-width="3"/></symbol>
+  <symbol id="i-suspensao" viewBox="0 0 24 24"><path d="M8 3h8M8 21h8"/><path d="M8 5.5l8 2-8 2 8 2-8 2 8 2-8 2 8 2"/></symbol>
+  <symbol id="i-motor" viewBox="0 0 24 24"><path d="M4 10h2V8h3V6h6v2h3v3h2v5h-2v2h-5l-2 2H7v-4H4z"/><path d="M11 6V4M9 4h4"/></symbol>
+  <symbol id="i-raio" viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></symbol>
+  <symbol id="i-floco" viewBox="0 0 24 24"><path d="M12 2.5v19M4 7l16 10M20 7L4 17"/><path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/></symbol>
+  <symbol id="i-cambio" viewBox="0 0 24 24"><circle cx="5.5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="18.5" cy="5" r="1.8"/><circle cx="5.5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><path d="M5.5 6.8v10.4M12 6.8v10.4M18.5 6.8V12H5.5"/></symbol>
+  <symbol id="i-scanner" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8 6.5h8v6H8z"/><path d="M9 10l1.5-1.5 1.5 1.5 1.5-2 1 1.2"/><path d="M9 16h.01M12 16h.01M15 16h.01"/></symbol>
+  <symbol id="i-maleta" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V4.5h7V7M3 12.5h18M10.5 12.5v2h3v-2"/></symbol>
+  <symbol id="i-olho" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-dinheiro" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6.5 9.5h.01M17.5 14.5h.01"/></symbol>
+  <symbol id="i-estrada" viewBox="0 0 24 24"><path d="M8 3L4 21M16 3l4 18M12 4v2.5M12 10v3M12 16.5V20"/></symbol>
+  <symbol id="i-elevador" viewBox="0 0 24 24"><path d="M4 21V3M20 21V3M4 9h16"/><path d="M7 9l1.5-3h7L17 9"/><circle cx="8.5" cy="10.5" r="1.3"/><circle cx="15.5" cy="10.5" r="1.3"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/></symbol>
 </svg>
 
-<script src="app.js" defer></script>
+<script src="app.js"></script>
 </body>
 </html>
